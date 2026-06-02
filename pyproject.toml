@@ -1,7 +1,7 @@
 [project]
-name = "facetemperature"
-version = "0.1.0"
-description = "Add your description here"
+name = "face-temperature"
+version = "1.0.0"
+description = "Simple script that mesures body temperature"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
