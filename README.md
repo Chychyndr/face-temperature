@@ -1,0 +1,34 @@
+# Face Temperature Demo
+
+Small Python demo that detects a face from a webcam and shows an approximate temperature above it.
+
+The temperature in this project is simulated for visual/demo purposes.
+
+## Run
+
+Indoor mode:
+
+```bash
+uv run python face_temp.py --mode indoor --mirror
+```
+
+Outdoor mode:
+
+```bash
+uv run python face_temp.py --mode outdoor --mirror
+```
+
+Neutral mode:
+
+```bash
+uv run python face_temp.py --mode neutral --mirror
+```
+
+## Controls
+
+Press `Q` to close the window.
+
+## Notes
+
+The script uses OpenCV Haar Cascade face detection.
+It works fine for a simple demo, but can be unstable with bad lighting, side faces, masks, or low camera quality.
