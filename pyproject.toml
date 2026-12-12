@@ -1,7 +1,7 @@
 [project]
 name = "face-temperature"
 version = "1.0.0"
-description = "Simple script that mesures body temperature"
+description = "Webcam face detection demo with simulated temperature values"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
