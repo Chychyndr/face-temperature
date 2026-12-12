@@ -1,8 +1,14 @@
 # Face Temperature Demo
 
-Small Python demo that detects a face from a webcam and shows an approximate temperature above it.
+Small Python demo that detects a face from a webcam and shows a simulated temperature above it.
 
-The temperature in this project is simulated for visual/demo purposes.
+The temperature is randomly simulated for demonstration purposes. A standard webcam cannot measure body temperature; the displayed values are not medical measurements.
+
+## Requirements
+
+- Python 3.12+
+- [uv](https://docs.astral.sh/uv/)
+- A webcam or video file
 
 ## Run
 
@@ -32,3 +38,7 @@ Press `Q` to close the window.
 
 The script uses OpenCV Haar Cascade face detection.
 It works fine for a simple demo, but can be unstable with bad lighting, side faces, masks, or low camera quality.
+
+## License
+
+[MIT](LICENSE)
