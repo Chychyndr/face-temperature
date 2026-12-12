@@ -3,8 +3,8 @@ revision = 3
 requires-python = ">=3.12"
 
 [[package]]
-name = "facetemperature"
-version = "0.1.0"
+name = "face-temperature"
+version = "1.0.0"
 source = { virtual = "." }
 dependencies = [
     { name = "numpy" },
